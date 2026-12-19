@@ -21,8 +21,8 @@ pkg install nodejs git -y
 ### Clone and install
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/faceless6135/faqbot.git
+cd faqbot
 npm install
 
 ```
@@ -66,8 +66,8 @@ sudo apt install -y nodejs
 ### Clone and install
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/faceless6135/faqbot.git
+cd faqbot
 npm install
 
 ```
@@ -81,7 +81,7 @@ npm install
 
 ```bash
 sudo npm install -g pm2
-pm2 start index.js --name faq-bot
+pm2 start index.js --name faqbot
 pm2 save
 pm2 startup
 
@@ -94,7 +94,7 @@ pm2 startup
 After editing or replacing `faqs.json`:
 
 ```bash
-pm2 restart faq-bot
+pm2 restart faqbot
 
 ```
 
